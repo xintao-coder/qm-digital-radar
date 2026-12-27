@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2024-06",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20240601",
+      "month": "2024-06",
+      "event_date": "2024-06-28",
+      "country": "日本",
+      "region": "亚太",
+      "category": "标准与法规",
+      "dimension": "数字孪生",
+      "title": "日本 METI 与 NEDO 联合发布《智能制造开发指南》",
+      "summary": "指南面向制造企业，以经营管理与业务改革课题识别为起点规划数字方案，强调跨采购、研发、设计、销售与制造的全流程总优化，并提供按生产系统分类的课题清单与案例集。",
+      "impact": "质量管理数字化立项应从经营课题与全流程视角出发，而非从单点工具起步；可作为数智化路线图的需求侧框架。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "METI 新闻稿",
+      "source_url": "https://www.meti.go.jp/english/press/2024/0628_002.html",
+      "org": "METI / NEDO",
+      "metric": "",
+      "metric_value": "",
+      "tags": "智能制造;全流程优化;软法",
+      "review_status": "已审校",
+      "tag_list": [
+        "智能制造",
+        "全流程优化",
+        "软法"
+      ]
+    }
+  ]
+}

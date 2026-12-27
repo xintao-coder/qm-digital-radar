@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-10",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20251001",
+      "month": "2025-10",
+      "event_date": "",
+      "country": "英国",
+      "region": "欧洲",
+      "category": "监管机制",
+      "dimension": "监管沙盒",
+      "title": "MHRA 发布 AI Airlock 试点阶段报告",
+      "summary": "试点于 2024 年 4 月至 2025 年 3 月运行，共收到 40 份申请、5 项入选、4 项完成；采用定向、计划、测试、评审四阶段模型，识别合成数据合规证据与上市后监管等缺口。",
+      "impact": "为 AI 医疗器械的质量证据与变更管理提供监管试验场，试点结论直接输入英国国家 AI 委员会的政策评估。",
+      "maturity": "试点",
+      "evidence_level": "一手官方",
+      "source_name": "MHRA AI Airlock 试点报告",
+      "source_url": "https://assets.publishing.service.gov.uk/media/68ee1fb88427701993d5e02c/AI_Airlock_Sandbox_Programme_Report_Final.pdf",
+      "org": "MHRA",
+      "metric": "申请 / 入选 / 完成",
+      "metric_value": "40 / 5 / 4",
+      "tags": "监管沙盒;合成数据;上市后监督",
+      "review_status": "已审校",
+      "tag_list": [
+        "监管沙盒",
+        "合成数据",
+        "上市后监督"
+      ]
+    }
+  ]
+}

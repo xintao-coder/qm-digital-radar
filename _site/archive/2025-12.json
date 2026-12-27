@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-12",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20251201",
+      "month": "2025-12",
+      "event_date": "2025-12-11",
+      "country": "国际(ISO)",
+      "region": "国际组织",
+      "category": "标准与法规",
+      "dimension": "QMS体系",
+      "title": "ISO/DIS 9001 以 97% 赞成率通过",
+      "summary": "ISO/TC 176/SC 2 公布国际标准草案投票结果，公众意见期于 2025 年 11 月 19 日结束；第六版质量管理体系标准进入最终草案阶段。",
+      "impact": "ISO 9001 换版进入不可逆阶段，组织应启动条款差距分析与质量文化、领导作用方面的准备。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "ISO/TC 176/SC 2 新闻",
+      "source_url": "https://committee.iso.org/sites/tc176sc2/home/news.default.html",
+      "org": "ISO/TC 176/SC 2",
+      "metric": "赞成率",
+      "metric_value": "97%",
+      "tags": "ISO9001;DIS;换版",
+      "review_status": "已审校",
+      "tag_list": [
+        "ISO9001",
+        "DIS",
+        "换版"
+      ]
+    }
+  ]
+}

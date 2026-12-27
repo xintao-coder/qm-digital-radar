@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-06",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20260601",
+      "month": "2026-06",
+      "event_date": "",
+      "country": "英国",
+      "region": "欧洲",
+      "category": "监管机制",
+      "dimension": "监管沙盒",
+      "title": "MHRA 发布 AI Airlock 第二阶段报告",
+      "summary": "第二阶段于 2025 年 4 月至 2026 年 3 月运行，收到 51 份申请并入选 7 个案例，聚焦预期用途与验证、预定变更控制计划与上市后监督、AI 体外诊断性能评估三大挑战；DHSC 已资助 2026 年 4 月起三年期第三阶段。",
+      "impact": "监管重心从单点算法验证转向可演进 AI 系统的变更控制与持续性能证据，对质量体系的上市后反馈闭环提出更高要求。",
+      "maturity": "试点",
+      "evidence_level": "一手官方",
+      "source_name": "MHRA AI Airlock Phase 2 报告",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6a27ece1e371d9d2c0052aca/AI_Airlock_Phase_2_Programme_Report.pdf",
+      "org": "MHRA",
+      "metric": "申请 / 案例",
+      "metric_value": "51 / 7",
+      "tags": "监管沙盒;PCCP;上市后监督",
+      "review_status": "已审校",
+      "tag_list": [
+        "监管沙盒",
+        "PCCP",
+        "上市后监督"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-02",
+  "count": 2,
+  "records": [
+    {
+      "record_id": "R20260202",
+      "month": "2026-02",
+      "event_date": "",
+      "country": "美国",
+      "region": "北美",
+      "category": "标准与法规",
+      "dimension": "CSA/CSV",
+      "title": "FDA 发布 CSA 最终指南并取代 2025 年版",
+      "summary": "《Computer Software Assurance for Production and Quality Management System Software》最终版明确以风险导向方法建立对生产与质量管理系统的自动化置信度，取代 2025 年 9 月 24 日发布的版本。",
+      "impact": "计算机化系统验证从逐行脚本测试转向基于风险的分级证据，对 AI 与自动化质检软件的验证投入分配具有直接指导意义。",
+      "maturity": "已生效",
+      "evidence_level": "一手官方",
+      "source_name": "FDA 指南文档页",
+      "source_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/computer-software-assurance-production-and-quality-management-system-software",
+      "org": "FDA",
+      "metric": "",
+      "metric_value": "",
+      "tags": "CSA;CSV;风险导向验证",
+      "review_status": "已审校",
+      "tag_list": [
+        "CSA",
+        "CSV",
+        "风险导向验证"
+      ]
+    },
+    {
+      "record_id": "R20260201",
+      "month": "2026-02",
+      "event_date": "2026-02-02",
+      "country": "美国",
+      "region": "北美",
+      "category": "标准与法规",
+      "dimension": "QMS体系",
+      "title": "FDA 质量体系法规 QMSR 正式生效",
+      "summary": "修订 21 CFR Part 820 并以引用方式纳入 ISO 13485:2016；同日起停用 QSIT 检查技术，改用合规程序 CP 7382.850，FDA 可检查管理评审、质量审核与供应商审核报告。",
+      "impact": "医疗器械质量管理体系与国际标准进一步趋同；供应商审核与管理评审记录的可提供性成为检查重点。",
+      "maturity": "已生效",
+      "evidence_level": "一手官方",
+      "source_name": "FDA Overview of Device Regulation",
+      "source_url": "https://www.fda.gov/medicaldevices/deviceregulationandguidance/overview",
+      "org": "FDA",
+      "metric": "引用标准",
+      "metric_value": "ISO 13485:2016",
+      "tags": "QMSR;ISO13485;检查程序",
+      "review_status": "已审校",
+      "tag_list": [
+        "QMSR",
+        "ISO13485",
+        "检查程序"
+      ]
+    }
+  ]
+}

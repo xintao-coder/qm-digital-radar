@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-07",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20260701",
+      "month": "2026-07",
+      "event_date": "2026-07-24",
+      "country": "欧盟",
+      "region": "欧洲",
+      "category": "标准与法规",
+      "dimension": "合规自动化",
+      "title": "欧盟《AI 数字综合法案》(EU) 2026/1744 公布",
+      "summary": "该条例于 7 月 8 日通过、7 月 24 日刊登官方公报，修订 AI Act 等三部法规；明确仅用于质量控制等用途的 AI 不构成安全组件（除非失效会危及健康与安全），并调整高风险适用时点与中小企业简化要求。",
+      "impact": "制造业质量用途 AI 的合规边界获得明确澄清；但部门法同等保护下的要求整合与逐步适用时点仍需逐案核对。",
+      "maturity": "已生效",
+      "evidence_level": "一手官方",
+      "source_name": "EUR-Lex (EU) 2026/1744",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=en",
+      "org": "欧盟议会与理事会",
+      "metric": "",
+      "metric_value": "",
+      "tags": "AI Act;Digital Omnibus;安全组件",
+      "review_status": "已审校",
+      "tag_list": [
+        "AI Act",
+        "Digital Omnibus",
+        "安全组件"
+      ]
+    }
+  ]
+}

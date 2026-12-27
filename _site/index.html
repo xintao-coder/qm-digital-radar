@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN" data-build-version="local">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>发达国家质量管理数智化观察 | 趋势与案例月度雷达</title>
+  <meta name="description" content="跟踪美国、德国、日本、英国、欧盟等发达经济体质量管理数智化的标准动态、监管机制、技术趋势与企业案例。每月更新，所有条目均附一手来源。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">QM</span><span>发达国家质量管理数智化观察</span></div>
+    <a class="repository-link" href="https://github.com/" id="repo-link" target="_blank" rel="noopener noreferrer">数据来源与更新记录 ↗</a>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <p class="eyebrow">QUALITY MANAGEMENT · DIGITAL INTELLIGENCE RADAR <span class="eyebrow-sep">/</span> <span id="hero-month">—</span></p>
+      <h1>看懂发达国家质量管理<br>数智化正在怎么变</h1>
+      <p class="hero-summary">标准换版、监管细则、技术路径与量产案例，一处浏览。按国家、类别与维度交叉筛选，每条结论均可直达一手来源；只发布已审校条目，每月更新一次。</p>
+      <dl class="dataset-facts">
+        <div><dt>覆盖国家 / 组织</dt><dd id="hero-countries">—</dd></div>
+        <div><dt>已审校情报条目</dt><dd id="hero-total">—</dd></div>
+        <div><dt>时间跨度</dt><dd id="hero-span">—</dd></div>
+        <div><dt>更新频率</dt><dd>每月一次</dd></div>
+      </dl>
+    </section>
+
+    <div class="control-panel" role="region" aria-label="筛选条件">
+      <div class="control-field">
+        <label class="control-label" for="country-select">国家 / 组织</label>
+        <select id="country-select"><option value="all">全部</option></select>
+      </div>
+      <div class="control-field">
+        <span class="control-label">情报类别</span>
+        <div class="segment-control" id="category-control" role="group" aria-label="情报类别">
+          <button type="button" data-value="all" class="active">全部</button>
+          <button type="button" data-value="标准与法规">标准与法规</button>
+          <button type="button" data-value="监管机制">监管机制</button>
+          <button type="button" data-value="技术趋势">技术趋势</button>
+          <button type="button" data-value="企业案例">企业案例</button>
+        </div>
+      </div>
+      <div class="control-field">
+        <label class="control-label" for="dimension-select">数智化维度</label>
+        <select id="dimension-select"><option value="all">全部</option></select>
+      </div>
+      <div class="control-field">
+        <label class="control-label" for="range-select">时间范围</label>
+        <select id="range-select">
+          <option value="6">近 6 个月</option>
+          <option value="12" selected>近 12 个月</option>
+          <option value="all">全部</option>
+        </select>
+      </div>
+      <div class="control-field">
+        <label class="control-label" for="record-search">关键词检索</label>
+        <input id="record-search" type="search" placeholder="标准号 / 机构 / 技术 / 关键词" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="page-status" id="page-status" role="status">正在加载月度情报数据…</div>
+
+    <div id="dashboard" hidden>
+      <section class="section overview-grid" aria-label="趋势总览">
+        <div class="panel chart-card">
+          <div class="panel-head">
+            <div>
+              <p class="section-kicker">MONTHLY CADENCE</p>
+              <h2>月度情报发布密度</h2>
+            </div>
+            <p class="section-caption" id="chart-subtitle">—</p>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="trend-chart" aria-label="月度情报条目数量堆叠柱状图"></canvas>
+            <div class="chart-tooltip" id="chart-tooltip" hidden></div>
+          </div>
+          <div class="chart-legend" id="chart-legend"></div>
+          <p class="chart-note" id="chart-note">按归档月份与情报类别统计已审校条目；悬停柱体查看当月分类明细。点击月份柱可跳转该月静态归档页。</p>
+        </div>
+        <aside class="latest-card" aria-label="本月焦点">
+          <p class="latest-eyebrow">LATEST FOCUS</p>
+          <div id="latest-content"></div>
+        </aside>
+      </section>
+
+      <section class="section panel" aria-label="国家与维度矩阵">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">COUNTRY × DIMENSION</p>
+            <h2>国家 / 组织 × 数智化维度</h2>
+          </div>
+          <p class="section-caption">点击数值可联动筛选</p>
+        </div>
+        <div class="matrix-wrap">
+          <table class="matrix-table">
+            <thead id="matrix-head"></thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section panel" aria-label="类别分布">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">CATEGORY MIX</p>
+            <h2 id="distribution-title">情报类别分布</h2>
+          </div>
+          <p class="section-caption" id="distribution-count">—</p>
+        </div>
+        <div class="distribution-bar" id="distribution-bar"></div>
+        <dl class="distribution-legend" id="distribution-legend"></dl>
+      </section>
+
+      <section class="section panel" aria-label="情报条目清单">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">EVIDENCE LEDGER</p>
+            <h2>已审校情报清单</h2>
+          </div>
+          <p class="section-caption" id="records-count">—</p>
+        </div>
+        <div class="table-shell">
+          <table class="records-table">
+            <thead>
+              <tr>
+                <th scope="col">月份</th>
+                <th scope="col">条目与摘要</th>
+                <th scope="col">类别</th>
+                <th scope="col">国家 / 组织</th>
+                <th scope="col">量化指标</th>
+                <th scope="col">成熟度</th>
+              </tr>
+            </thead>
+            <tbody id="records-body"></tbody>
+          </table>
+        </div>
+        <p class="table-hint">点击任意行查看落地启示与一手来源链接；“待审校”条目不进入本清单与线上发布。</p>
+        <div class="record-detail" id="record-detail" hidden></div>
+      </section>
+
+      <section class="section" aria-label="近 12 个有记录月份">
+        <div class="panel-head">
+          <div>
+            <p class="section-kicker">RECENT MONTHS</p>
+            <h2>近 12 个更新月份</h2>
+          </div>
+          <p class="section-caption">点击进入静态归档</p>
+        </div>
+        <div class="history-grid" id="history-grid"></div>
+      </section>
+
+      <section class="method-section" aria-label="方法与口径">
+        <div class="method-inner">
+          <p class="section-kicker">METHODOLOGY &amp; CALIBER</p>
+          <h2>数据口径与使用边界</h2>
+          <div class="method-grid">
+            <div>
+              <strong>单一事实源</strong>
+              <p>全部页面内容由仓库根目录 qm_radar.csv 生成，不维护第二份手工数据副本；每次提交先过校验门禁，再由 GitHub Actions 构建部署。</p>
+            </div>
+            <div>
+              <strong>审校放行机制</strong>
+              <p>月度检索新入库条目先标为“待审校”，核验一手来源与原文口径后改为“已审校”才会展示，避免未经核实的信息流出。</p>
+            </div>
+            <div>
+              <strong>证据等级与不推断原则</strong>
+              <p>区分一手官方、一手企业与权威转载；量化指标仅抄录原文明确给出的数值，不从案例推断良率、收益或标准条款。</p>
+            </div>
+            <div>
+              <strong>月度更新而非实时</strong>
+              <p>按自然月归档，聚焦有实质变化的法规、标准、监管机制与落地案例；无重大事件的月份不强行凑数，缺失月份会在校验中提示。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="city-index" aria-label="月度归档索引">
+        <p class="section-kicker">ARCHIVE INDEX</p>
+        <h2>月度静态归档</h2>
+        <p class="city-index-intro">无需 JavaScript 即可阅读的月度快照，便于分享与引用。</p>
+        <div class="index-list" id="archive-index"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <span>数据更新：每月一次 · 仅展示已审校且附一手来源的条目 · 不构成合规或认证意见</span>
+    <span id="footer-version">dev</span>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>

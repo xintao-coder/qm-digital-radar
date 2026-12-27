@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-11",
+  "count": 3,
+  "records": [
+    {
+      "record_id": "R20251101",
+      "month": "2025-11",
+      "event_date": "",
+      "country": "德国",
+      "region": "欧洲",
+      "category": "企业案例",
+      "dimension": "AI质检",
+      "title": "西门子 Inspekto 在 Schmitt + Meissner 实现注塑件 100% 在线质检",
+      "summary": "针对汽车透光注塑件，Inspekto 自学习机器视觉在注塑后在线检测 100% 零件，无需外部 AI 专家或复杂编程即可随产品变化自适应；官方给出 95% 流程自动化、投资回收期不足 1 年。",
+      "impact": "低代码自学习视觉检测降低中小制造企业的 AI 质检门槛，100% 全检替代抽检带来过程质量数据密度提升。",
+      "maturity": "规模化应用",
+      "evidence_level": "一手企业",
+      "source_name": "Siemens References",
+      "source_url": "https://references.siemens.com/en/reference/schmitt--meissner-gmbh?id=RMW00602",
+      "org": "Siemens / Schmitt + Meissner",
+      "metric": "流程自动化 / 投资回收",
+      "metric_value": "95% / 不足 1 年",
+      "tags": "100%在线检测;自学习;注塑",
+      "review_status": "已审校",
+      "tag_list": [
+        "100%在线检测",
+        "自学习",
+        "注塑"
+      ]
+    },
+    {
+      "record_id": "R20251102",
+      "month": "2025-11",
+      "event_date": "",
+      "country": "德国",
+      "region": "欧洲",
+      "category": "企业案例",
+      "dimension": "AI质检",
+      "title": "西门子 Inspekto 在 sinit 注塑产线落地自学习视觉检测",
+      "summary": "针对缺料、溢边等典型注塑缺陷，Siemens Inspekto 以即用型软硬件部署于生产机台内，由项目负责人独立完成配置与运行，无需机器视觉编程经验。",
+      "impact": "体现边缘即插即用型 AI 质检的部署模式；案例未提供量化收益，不宜推断具体良率改善幅度。",
+      "maturity": "规模化应用",
+      "evidence_level": "一手企业",
+      "source_name": "Siemens References",
+      "source_url": "https://references.siemens.com/en/reference/sinit-kunststoffwerke-gmbh--co-kg?id=RMW00645",
+      "org": "Siemens / sinit",
+      "metric": "",
+      "metric_value": "",
+      "tags": "自学习;注塑;边缘视觉",
+      "review_status": "已审校",
+      "tag_list": [
+        "自学习",
+        "注塑",
+        "边缘视觉"
+      ]
+    },
+    {
+      "record_id": "R20251103",
+      "month": "2025-11",
+      "event_date": "",
+      "country": "德国",
+      "region": "欧洲",
+      "category": "企业案例",
+      "dimension": "AI质检",
+      "title": "西门子边缘视觉质检应用于冷冻烘焙品产线",
+      "summary": "Coppenrath & Wiese 采用 Visual Inspection Cockpit 边缘应用，在 SIMATIC IPC BX-59A 工业边缘设备上本地分类质量特征；官方披露员工减负约 90%、多套设备维护工作量至少减少 50%，并可给出可量化的产品质量陈述。",
+      "impact": "边缘推理将质检数据留在产线侧，兼顾实时性与可量化质量证明；员工转向更高附加值任务。",
+      "maturity": "规模化应用",
+      "evidence_level": "一手企业",
+      "source_name": "Siemens References",
+      "source_url": "https://references.siemens.com/en/reference?id=RMW00603",
+      "org": "Siemens / Coppenrath & Wiese",
+      "metric": "员工减负 / 维护减少",
+      "metric_value": "约 90% / 至少 50%",
+      "tags": "边缘AI;视觉质检;食品",
+      "review_status": "已审校",
+      "tag_list": [
+        "边缘AI",
+        "视觉质检",
+        "食品"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-12",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20261201",
+      "month": "2026-12",
+      "event_date": "2026-12-09",
+      "country": "美国",
+      "region": "北美",
+      "category": "技术趋势",
+      "dimension": "数据治理",
+      "title": "NIST 发布 SI RMF 2.0 初始公开草案",
+      "summary": "NIST 风险管理框架资源页公布 NIST SP 2400-101《Super Intelligence Risk Management Framework 2.0》初始公开草案，并在框架资源说明中以 SI 术语替代原 AI 称谓；仍处于草案与意见征集阶段。",
+      "impact": "美国国家层面 AI 风险管理框架进入术语与结构重整期，跟踪正式版发布前不宜将其当作稳定合规依据。",
+      "maturity": "草案",
+      "evidence_level": "一手官方",
+      "source_name": "NIST RMF 资源页",
+      "source_url": "https://www.nist.gov/itl/ai-risk-management-framework/ai-risk-management-framework-resources",
+      "org": "NIST",
+      "metric": "",
+      "metric_value": "",
+      "tags": "AI RMF;SI RMF;草案",
+      "review_status": "已审校",
+      "tag_list": [
+        "AI RMF",
+        "SI RMF",
+        "草案"
+      ]
+    }
+  ]
+}

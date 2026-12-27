@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-06",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20250601",
+      "month": "2025-06",
+      "event_date": "",
+      "country": "德国",
+      "region": "欧洲",
+      "category": "企业案例",
+      "dimension": "AI质检",
+      "title": "博世希尔德斯海姆工厂用生成式 AI 合成缺陷图训练定子焊接 AOI",
+      "summary": "针对新定子产线缺陷样本稀缺问题，博世研究团队以少量真实图像生成约 15000 张合成缺陷图训练视觉检测模型；人工目检平均检出率 70% 至 90%，成熟 AI 模型接近 100%，项目周期预计缩短约 6 个月。",
+      "impact": "合成数据成为小样本高可靠质量场景的可落地手段，但需由工艺专家持续校准 OK/NG 判据以控制误报。",
+      "maturity": "规模化应用",
+      "evidence_level": "一手企业",
+      "source_name": "Bosch Stories",
+      "source_url": "https://www.bosch.com/stories/ai-image-recognition-production/",
+      "org": "Bosch",
+      "metric": "合成图像 / 周期缩短",
+      "metric_value": "约 15000 张 / 约 6 个月",
+      "tags": "合成数据;AOI;小样本",
+      "review_status": "已审校",
+      "tag_list": [
+        "合成数据",
+        "AOI",
+        "小样本"
+      ]
+    }
+  ]
+}

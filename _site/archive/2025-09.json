@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-09",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20250901",
+      "month": "2025-09",
+      "event_date": "",
+      "country": "德国",
+      "region": "欧洲",
+      "category": "企业案例",
+      "dimension": "数据治理",
+      "title": "博世 Tech Day 2025：投资超 25 亿欧元推进 AI 与生产多智能体",
+      "summary": "博世宣布至 2027 年底在 AI 领域投入超 25 亿欧元，并在制造环节引入由人类或协调智能体监督的多智能体系统以并行执行工序，强调 AI 可靠检查制造质量。",
+      "impact": "欧洲工业巨头将多智能体 AI 纳入生产体系，质量管理需同步定义智能体权限边界、监督机制与放行责任。",
+      "maturity": "规模化应用",
+      "evidence_level": "一手企业",
+      "source_name": "Bosch 新闻稿",
+      "source_url": "https://www.bosch-presse.de/pressportal/de/en/bosch-tech-day-2025-bosch-invests-heavily-in-ai-as-a-growth-driver-277250.html",
+      "org": "Bosch",
+      "metric": "AI 投资",
+      "metric_value": "超 25 亿欧元",
+      "tags": "Agentic AI;多智能体;工业AI",
+      "review_status": "已审校",
+      "tag_list": [
+        "Agentic AI",
+        "多智能体",
+        "工业AI"
+      ]
+    }
+  ]
+}

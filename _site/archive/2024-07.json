@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2024-07",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20240701",
+      "month": "2024-07",
+      "event_date": "2024-07-26",
+      "country": "美国",
+      "region": "北美",
+      "category": "技术趋势",
+      "dimension": "数据治理",
+      "title": "NIST AI 600-1 生成式 AI 风险管理框架画像发布",
+      "summary": "作为 AI RMF 1.0 的跨行业配套文件，列出生成式 AI 特有或被放大的 12 类风险并给出 200 余项建议行动，聚焦治理、内容溯源、部署前测试与事件披露四大考量。",
+      "impact": "为质量体系内使用大模型的场景提供可映射的风险清单与验证出发点，属自愿性框架而非强制法规。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "NIST AI 600-1",
+      "source_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "org": "NIST",
+      "metric": "风险类别 / 建议行动",
+      "metric_value": "12 类 / 200+ 项",
+      "tags": "AI RMF;生成式AI;风险治理",
+      "review_status": "已审校",
+      "tag_list": [
+        "AI RMF",
+        "生成式AI",
+        "风险治理"
+      ]
+    }
+  ]
+}

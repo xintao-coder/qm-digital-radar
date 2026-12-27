@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-08",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20260801",
+      "month": "2026-08",
+      "event_date": "2026-08-07",
+      "country": "国际(ISO)",
+      "region": "国际组织",
+      "category": "标准与法规",
+      "dimension": "QMS体系",
+      "title": "ISO/FDIS 9001 获批",
+      "summary": "ISO/TC 176/SC 2 宣布最终草案获国际支持通过，为 2026 年 9 月正式发布扫清最后程序障碍。",
+      "impact": "ISO 9001:2015 的替代进入倒计时，可正式启动认证机构沟通与转版方案评审。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "ISO/TC 176/SC 2 新闻",
+      "source_url": "https://committee.iso.org/sites/tc176sc2/home/news.default.html",
+      "org": "ISO/TC 176/SC 2",
+      "metric": "",
+      "metric_value": "",
+      "tags": "ISO9001;FDIS;获批",
+      "review_status": "已审校",
+      "tag_list": [
+        "ISO9001",
+        "FDIS",
+        "获批"
+      ]
+    }
+  ]
+}

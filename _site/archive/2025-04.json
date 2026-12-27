@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "month": "2025-04",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20250401",
+      "month": "2025-04",
+      "event_date": "2025-04-04",
+      "country": "日本",
+      "region": "亚太",
+      "category": "标准与法规",
+      "dimension": "数据治理",
+      "title": "日本总务省与经产省发布《AI 事业者指南 Ver1.1》",
+      "summary": "整合此前三份指南形成统一软法框架，提出 10 项共同指导原则，将主体划分为 AI 开发者、提供者与业务使用者三类，并强调管理层建立 AI 治理与监测机制。",
+      "impact": "对制造业而言，AI 质检系统的使用方同样承担治理责任；日本采取无法律约束力的软法路线并定位为持续更新的活文件。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "METI 指南 PDF",
+      "source_url": "https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/pdf/20240419_14.pdf",
+      "org": "MIC / METI",
+      "metric": "共同指导原则",
+      "metric_value": "10 项",
+      "tags": "软法;AI治理;三主体",
+      "review_status": "已审校",
+      "tag_list": [
+        "软法",
+        "AI治理",
+        "三主体"
+      ]
+    }
+  ]
+}

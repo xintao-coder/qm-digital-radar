@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 2,
+  "month": "2026-01",
+  "count": 1,
+  "records": [
+    {
+      "record_id": "R20260101",
+      "month": "2026-01",
+      "event_date": "2026-01-14",
+      "country": "国际(美欧)",
+      "region": "国际组织",
+      "category": "标准与法规",
+      "dimension": "数据治理",
+      "title": "FDA 与 EMA 联合发布药物研发 AI 良好实践 10 项原则",
+      "summary": "CDER/CBER 与 EMA 共同制定，覆盖非临床、临床、上市后与生产阶段，强调以人为本、基于风险、遵循 GxP 等标准、明确使用情境、数据治理与可追溯文档、生命周期管理与数据漂移再评估。",
+      "impact": "欧美监管首次就药品全生命周期 AI 证据生成达成共识框架，虽不具强制力，但为未来 GxP 检查与标准协调提供蓝本。",
+      "maturity": "已发布",
+      "evidence_level": "一手官方",
+      "source_name": "FDA 指南页面",
+      "source_url": "https://www.fda.gov/about-fda/artificial-intelligence-drug-development/guiding-principles-good-ai-practice-drug-development",
+      "org": "FDA / EMA",
+      "metric": "指导原则",
+      "metric_value": "10 项",
+      "tags": "GxP;COU;数据治理;生命周期",
+      "review_status": "已审校",
+      "tag_list": [
+        "GxP",
+        "COU",
+        "数据治理",
+        "生命周期"
+      ]
+    }
+  ]
+}
