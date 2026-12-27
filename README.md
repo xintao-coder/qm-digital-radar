@@ -15,7 +15,7 @@
 推送到 GitHub 并启用 Pages 后访问：
 
 ```
-https://<你的用户名>.github.io/qm-digital-radar/
+https://xintao-coder.github.io/qm-digital-radar/
 ```
 
 页面提供：
